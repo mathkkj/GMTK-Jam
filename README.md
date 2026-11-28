@@ -6,7 +6,7 @@
 
 Enfrente ondas de inimigos, escolha melhorias por meio de cartas e utilize suas habilidades para sobreviver. Com uma proposta baseada em tempo limitado, seu objetivo é resistir aos desafios antes que o cronômetro chegue ao fim.
 
-Desenvolvido em colaboração por Math Dev e Derick Vasconcellos, utilizando **Godot Engine**.
+Desenvolvido em colaboração por Math Dev, Derick Vasconcellos e AOED22, utilizando **Godot Engine**.
 
 ---
 
@@ -16,4 +16,4 @@ Desenvolvido em colaboração por Math Dev e Derick Vasconcellos, utilizando **G
 
 Fight waves of enemies, choose upgrades through a card-based system and use your abilities to survive. With a time-limited gameplay concept, your goal is to overcome the challenges before the countdown reaches zero.
 
-Developed collaboratively by Math Dev and Derick Vasconcellos using **Godot Engine**.
+Developed collaboratively by Math Dev, Derick Vasconcellos and AOED22 using **Godot Engine**.
